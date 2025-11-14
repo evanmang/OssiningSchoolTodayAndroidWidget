@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Ossining Escuela Hoy</string>
+    <string name="widget_description">Un widget que muestra el horario escolar de Ossining para hoy.</string>
+    
+    <!-- Configuration screen -->
+    <string name="config_title">Configurar Widget</string>
+    <string name="config_instructions">Pega tu configuración JSON a continuación:</string>
+    <string name="config_details">Visita https://ossining-school-today.vercel.app para configurar tu perfil. Haz clic en \"Crear URL/Widget\", luego selecciona \"Crear Widget de Android\", configura las preferencias de tu widget y haz clic en \"Copiar JSON\", después pega el código de configuración a continuación.</string>
+    <string name="config_add_button">Agregar Widget</string>
+    <string name="config_error_empty">Por favor pega la configuración JSON</string>
+    <string name="config_error_invalid">JSON inválido: %1$s</string>
+    <string name="config_saving">Guardando configuración para %1$s…</string>
+    <string name="config_success">El widget se cargará en breve…</string>
+</resources>

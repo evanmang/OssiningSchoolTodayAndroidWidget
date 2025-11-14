@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Ossining School Today</string>
+    <string name="widget_description">A widget that shows the Ossining school schedule for today.</string>
+    
+    <!-- Configuration screen -->
+    <string name="config_title">Configure Widget</string>
+    <string name="config_instructions">Paste your JSON configuration below:</string>
+    <string name="config_details">Visit https://ossining-school-today.vercel.app to set up your profile. Click \"Create URL/Widget\", then select \"Create Android Widget\" set up your widget preferences, and click \"Copy JSON\" then paste the configuration code below.</string>
+    <string name="config_add_button">Add Widget</string>
+    <string name="config_error_empty">Please paste JSON configuration</string>
+    <string name="config_error_invalid">Invalid JSON: %1$s</string>
+    <string name="config_saving">Saving configuration for %1$s…</string>
+    <string name="config_success">Widget will load shortly…</string>
+</resources>

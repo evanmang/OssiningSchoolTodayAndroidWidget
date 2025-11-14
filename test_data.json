@@ -1,0 +1,12 @@
+{
+  "childName": "Test Child",
+  "school": "Test School",
+  "schedule": "Regular Day",
+  "nextSchool": "Test School",
+  "nextSchedule": "Regular Day",
+  "nextDay": "Tomorrow",
+  "period": "3",
+  "periodDescription": "Math Class",
+  "periodTime": "10:30 AM",
+  "updated": "Just now"
+}

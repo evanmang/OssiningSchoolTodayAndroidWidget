@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Background -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#7B2D35" />
+            <corners android:radius="12dp" />
+        </shape>
+    </item>
+    
+    <!-- Content overlay -->
+    <item android:left="16dp" android:top="16dp" android:right="16dp" android:bottom="16dp">
+        <layer-list>
+            <!-- Title text simulation -->
+            <item android:top="0dp">
+                <shape android:shape="rectangle">
+                    <solid android:color="#FFFFFF" />
+                    <size android:width="120dp" android:height="3dp" />
+                </shape>
+            </item>
+            
+            <!-- Day text simulation -->
+            <item android:top="20dp">
+                <shape android:shape="rectangle">
+                    <solid android:color="#FFFFFF" />
+                    <size android:width="80dp" android:height="3dp" />
+                </shape>
+            </item>
+            
+            <!-- Lunch header simulation -->
+            <item android:top="40dp">
+                <shape android:shape="rectangle">
+                    <solid android:color="#FFFFFF" />
+                    <size android:width="40dp" android:height="2dp" />
+                </shape>
+            </item>
+            
+            <!-- Menu text lines simulation -->
+            <item android:top="50dp">
+                <shape android:shape="rectangle">
+                    <solid android:color="#FFFFFF" />
+                    <size android:width="200dp" android:height="1dp" />
+                </shape>
+            </item>
+            
+            <item android:top="55dp">
+                <shape android:shape="rectangle">
+                    <solid android:color="#FFFFFF" />
+                    <size android:width="180dp" android:height="1dp" />
+                </shape>
+            </item>
+            
+            <item android:top="60dp">
+                <shape android:shape="rectangle">
+                    <solid android:color="#FFFFFF" />
+                    <size android:width="160dp" android:height="1dp" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+</layer-list>
